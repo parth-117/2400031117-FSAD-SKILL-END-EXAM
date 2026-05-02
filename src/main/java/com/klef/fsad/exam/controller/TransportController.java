@@ -14,13 +14,13 @@ public class TransportController
     @Autowired
     private TransportService service;
 
-    // POST → Add Transport
+    
     @PostMapping("/add")
     public Transport addTransport(@RequestBody Transport t) {
         return service.addTransport(t);
     }
 
-    // DELETE → Delete Transport
+
     @DeleteMapping("/delete/{id}")
     public String deleteTransport(@PathVariable Long id) {
         return service.deleteTransport(id);
